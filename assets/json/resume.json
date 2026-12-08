@@ -42,13 +42,28 @@
   ],
   "awards": [
     {
-      "title": "上海市技术发明一等奖 First Prize of the Shanghai Technological Invention Award",
+      "title": "中国电子学会区块链分会研究论文激励计划",
+      "date": "2026-11",
+      "awarder": "中国电子学会区块链分会"
+    },
+    {
+      "title": "中国发明协会“发明创业奖项目奖”二等奖（第一完成人，Rank 1/7）",
+      "date": "2026-11",
+      "awarder": "中国发明协会"
+    },
+    {
+      "title": "中国发明协会“发明创业奖项目奖”一等奖（第二完成人，Rank 2/10）",
+      "date": "2026-11",
+      "awarder": "中国发明协会"
+    },
+    {
+      "title": "上海市技术发明一等奖 First Prize of the Shanghai Technological Invention Award (Rank 9/15)",
       "date": "2026-04-28",
       "awarder": "上海市人民政府 Shanghai Municipal People's Government",
       "url": "https://mp.weixin.qq.com/s/sxVJv7Rt5fejn_69MEWqSQ"
     },
     {
-      "title": "日内瓦国际发明展金奖 Geneva International Exhibition of Inventions Gold Medal",
+      "title": "日内瓦国际发明展金奖 Geneva International Exhibition of Inventions Gold Medal (Rank 5/10)",
       "date": "2025-05-12",
       "awarder": "Salon International des Inventions de Genève"
     },
@@ -120,7 +135,8 @@
       "icon": "fa-solid fa-hashtag",
       "keywords": [
         "Lead Guest Editor, Electronics, Special Issue on \"<a href='https://www.mdpi.com/journal/electronics/special_issues/XE813WSFK7'>New Trends for Blockchain Technology in IoT</a>\", 2025-2026",
-        "Guest Editor, Future Internet, Special Issue on \"<a href='https://www.mdpi.com/journal/futureinternet/special_issues/66KRNF6ME3'>Blockchain-Empowered Internet of Agents for Trusted and Autonomous Networked Systems</a>\", 2025-2026"
+        "Guest Editor, Future Internet, Special Issue on \"<a href='https://www.mdpi.com/journal/futureinternet/special_issues/66KRNF6ME3'>Blockchain-Empowered Internet of Agents for Trusted and Autonomous Networked Systems</a>\", 2025-2026",
+        "专刊客座编辑，网络与信息安全学报，专刊“<a href='https://mp.weixin.qq.com/s/yBNWTfvOYrY8irCIjiMsCg'>面向复杂环境的多智能体可信协同</a>”，2026"
       ]
     },
     {
@@ -137,6 +153,9 @@
       "keywords": [
         "PC Member, ACM WWW 2026",
         "PC Member, AAAI 2026 2027",
+        "PC Member, ICML 2026 2027",
+        "PC Member, DASFAA 2027",
+        "PC Member, BlockSys 2027",
         "TPC Member, IWCMC 2026",
         "TPC Member, BCRA <a href='https://2025.bcra-conf.org'>2025</a> 2026",
         "TPC Member, BSC Workshop (in conjunction with QRS) <a href='https://qrs25.techconf.org/track/workshops/bsc'>2025</a>",
@@ -145,63 +164,21 @@
         "TPC Member, IEEE ISPA <a href='https://www.ieee-ispa.org/2024/ispa/tpc.php'>2024</a> 2025",
         "TPC Member, IEEE VTC <a href='https://vtc2020spring.trackchair.com/track/1809'>2020-Spring</a> <a href='https://vtc2021spring.trackchair.com/track/1930'>2021-Spring</a>"
       ]
-    },
-    {
-      "name": "Invited Reviewer",
-      "icon": "fa-solid fa-hashtag",
-      "keywords": [
-        "IEEE Transactions on Mobile Computing",
-        "IEEE Transactions on Information Forensics and Security",
-        "IEEE Transactions on Dependable and Secure Computing",
-        "IEEE Transactions on Networking",
-        "IEEE Transactions on Computers",
-        "IEEE Transactions on Services Computing",
-        "IEEE Transactions on Knowledge and Data Engineering",
-        "IEEE Transactions on Software Engineering",
-        "IEEE Transactions on Intelligent Transportation Systems",
-        "IEEE Transactions on Systems, Man and Cybernetics: Systems",
-        "IEEE Transactions on Emerging Topics in Computing",
-        "IEEE Transactions on Industrial Informatics",
-        "IEEE Transactions on Green Communications and Networking",
-        "IEEE Transactions on Cognitive Communications and Networking",
-        "IEEE Transactions on Network Science and Engineering",
-        "IEEE Transactions on Consumer Electronics",
-        "IEEE Transactions on Network and Service Management",
-        "IEEE Transactions on Vehicular Technology",
-        "IEEE Transactions on Computational Social Systems",
-        "IEEE Transactions on Big Data",
-        "IEEE Journal on Selected Areas in Communications",
-        "IEEE Communications Surveys and Tutorials",
-        "IEEE Open Journal of the Computer Society",
-        "IEEE Communications Magazine",
-        "IEEE Network",
-        "IEEE Computer",
-        "IEEE Internet of Things Journal",
-        "IEEE Access",
-        "ACM Computing Surveys",
-        "ACM Transactions on Privacy and Security",
-        "ACM Transactions on the Web",
-        "Computer Communications",
-        "计算机学报",
-        "ACM Ubicomp/IMWUT 2021",
-        "EAI CollaborateCom 2022",
-        "IEEE ICDM 2023"
-      ]
-    },
-    {
-      "name": "Teaching Assistant",
-      "icon": "fa-solid fa-hashtag",
-      "keywords": ["[CS154] Thinking and Methodology in Programming (C++), 2019Fall", "[CS7341] Algorithm Analysis and Theory, 2021Spring"]
     }
   ],
   "projects": [
     {
-      "name": "主持，蚂蚁集团：\"智能体互连趋势下的新一代智能终端可信体系研究\"，Grant No. ，30万元",
+      "name": "主持，海南省自然科学基金青年基金项目：\"面向海南自贸港智慧交通的数据全链路安全共享关键技术\"，Grant No. ，6万元",
+      "startDate": "2027-01-01",
+      "endDate": "2029-12-31"
+    },
+    {
+      "name": "主持，蚂蚁集团：\"智能体互连趋势下的新一代智能终端可信体系研究\"，30万元",
       "startDate": "2025-12-01",
       "endDate": "2026-11-30"
     },
     {
-      "name": "课题负责人，上海市科学技术委员会：\"联盟链大规模灵活共识机制研究\"，Grant No. 24BC3201300，20万/189万元",
+      "name": "参与，上海市科学技术委员会：\"联盟链大规模灵活共识机制研究\"，Grant No. 24BC3201300，20万/189万元",
       "startDate": "2024-10-01",
       "endDate": "2025-09-30"
     },
